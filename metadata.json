@@ -1,0 +1,6 @@
+{
+  "name": "Voice Register",
+  "description": "Editable classroom marks, attendance, and review notes register filled by voice or text.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
